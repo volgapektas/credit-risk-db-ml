@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+psycopg2-binary
+SQLAlchemy
+python-dotenv
+streamlit
+joblib
